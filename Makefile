@@ -1,4 +1,4 @@
-.PHONY: start dev preview test build release-check
+.PHONY: start dev preview test build release-check deploy
 
 start: dev
 
@@ -16,3 +16,6 @@ build:
 
 release-check:
 	npm run release:check
+
+deploy:
+	npm run deploy
