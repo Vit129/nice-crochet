@@ -28,8 +28,8 @@
 //       → Copy Web App URL
 //    7. ใส่ Web App URL ใน NEXT_PUBLIC_CLICK_TRACKING_URL
 //       และ token จากขั้นตอน 4 ใน NEXT_PUBLIC_CLICK_TRACKING_TOKEN
-//       (ตั้งใน .env.local สำหรับ local dev, และใน GitHub Actions repo
-//       secrets + pages.yml env: สำหรับ production build) — URL เดียวกัน
+//       (ตั้งใน .env.local ใช้ทั้ง local dev และ production build
+//       ที่ npm run deploy สร้างจากเครื่องนี้) — URL เดียวกัน
 //       ใช้ทั้ง click tracking และ product flags
 //
 //  วิธีแก้โค้ดแล้ว deploy ใหม่ (ทำครั้งแรกตามขั้นตอนด้านบนก่อนเสมอ):
